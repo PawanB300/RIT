@@ -1,0 +1,25 @@
+{
+  "short_name": "Timer Log",
+  "name": "Reset Interval Timer",
+  "description": "Precision Interval & Reset Time Difference Tracker Widget",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' fill='%234f46e5'><rect width='512' height='512' rx='128' fill='%234f46e5'/><path d='M256 96a160 160 0 1 0 160 160A160 160 0 0 0 256 96zm0 288a128 128 0 1 1 128-128 128 128 0 0 1-128 128z' fill='%23ffffff'/><path d='M240 160h32v112h-32z' fill='%23ffffff'/><path d='M240 240h80v32h-80z' fill='%23ffffff'/></svg>",
+      "type": "image/svg+xml",
+      "sizes": "512x512 192x192 64x64 32x32"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "display": "standalone",
+  "orientation": "portrait",
+  "widgets": [
+    {
+      "name": "Timer Reset Widget",
+      "description": "Live timer with instant reset button on home screen",
+      "tag": "timer-widget",
+      "ms_ac_template": "widget.json"
+    }
+  ]
+}

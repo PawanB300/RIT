@@ -1,0 +1,6 @@
+{
+  "name": "Reset Interval Timer",
+  "description": "A precise timer app that logs the exact time difference between consecutive resets with statistics and log history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
